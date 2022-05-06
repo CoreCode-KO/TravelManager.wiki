@@ -23,7 +23,7 @@
 
 ### Diagram
 
-![ERD](https://user-images.githubusercontent.com/78928539/166904081-07e6490e-921e-4ba8-a83d-8796b53d5c8e.png)
+![ERD](https://user-images.githubusercontent.com/78928539/167107294-e7e0a7b1-9b31-41bc-9722-3d19d6f3670f.png)
 
 ### Entities descriptions
 
@@ -41,11 +41,7 @@
 * birth_date: Datetime - user's birthrate allowing to validate their age
 * created_at: Datetime - date when user registered
 * updated_at: Datetime - date when user updated information
-* role_id: BigInt - id of role for which user belongs
-
-#### Role - privileges that super users can have
-
-* type: Text - name of role
+* role: Enum - role for which user belongs
 
 #### Bans - user punishments for bad behavior
 
@@ -63,6 +59,12 @@
 * user_id: BigInt - id of user
 * category_id: BigInt - id of category
 
+
+#### UserTickets - tickets bought/booked by the user
+
+* user_id: BigInt - id of user
+* ticket_id: BigInt - id of ticket
+
 ****
 
 ### Data
@@ -72,16 +74,13 @@
 * name: Text - brand name
 * logo: Image
 * phone: String - brand main phone number
+* about: JSON - detailed information about the brand
 
 #### Management - information about management of the brand
 
 * user_id: BigInt - id of user
 * brand_id: BigInt - id of brand
-* management_role_id - id of role for which user belongs in brand
-
-#### ManagementRole - privileges that management users can have
-
-* type: Text - name of role
+* management_role - role for which user belongs in brand
 
 #### Business - information about business
 
@@ -96,11 +95,7 @@
 
 * user_id: BigInt - id of user
 * business_id: BigInt - id of business
-* employment_role_id - id of role for which user belongs in business
-
-#### BusinessRole - privileges that employment users can have
-
-* type: Text - name of role
+* business_role - role for which user belongs in business
 
 #### Category - categories of businesses and events
 
@@ -136,7 +131,7 @@
 * about: JSON - detail informations about ticket (e.g. QR code, seat number e.t.c)
 * name: Text - ticket name
 * price: Number - ticket price
-* status_id: BigInt - id of ticket status
+* status: Enum - ticket status
 * authorizer_id: BigInt - id of ticket authorizer
 * created_at: Datetime - date when ticket registered
 * edited_at: Datetime - date when ticket updated information
@@ -144,10 +139,6 @@
 #### TicketsCategory - categories of tickets
 
 * name: Text - name of category
-
-#### Statuses - statuses of tickets
-
-* name: Text - name of status
 
 #### Authorizers - informations about tickets authorizers
 
