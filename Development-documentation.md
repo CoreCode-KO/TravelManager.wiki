@@ -1,5 +1,13 @@
 # Development docs
 
+## Requirements
+
+* Rails 7
+* Angular 13
+* PostgreSQL 14
+* Minio (emulate AWS S3 Buckets)
+
+
 ## Dictionary
 
 * **User** - someone with account in the portal
