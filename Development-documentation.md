@@ -150,10 +150,61 @@
 
 ## Use Case Diagram
 
-
+![UC](https://user-images.githubusercontent.com/78928539/167591779-49ef6749-fe87-4d63-b4bd-52fe239cd7b8.png)
 
 ****
 
 ## User Stories
 
-### 
+### User
+
+1. As a user I would like to search transport, events, hotels and explore categories
+2. As a user I would like to book and create my tickets
+3. As a user I would like to change application and notifications settings
+4. As a user I would like to change my profile information
+5. As a user I would like to be able to delete the account
+6. As a user I would like to report inappropriate Businesses/Brands/Events
+7. As a user I would like to visit Business/Events Pages
+
+### Editor
+
+1. As a editor I would like to have all of user features
+2. As a editor I would like to be able to edit Business Profile/Page/Events 
+
+### Owner
+
+1. As a owner I would like to have all of editor features
+2. As a owner I would like to be able to create Business Profile/Page/Events
+3. As a owner I would like to be able to managing my business employees (Editors)
+
+### Manager
+
+1. As a manager I would like to have all of editor features
+2. As a manager I would like to be able to oversee the work of the employees of the businesses brand (Owners, Editors)
+3. As a manager I would like to be able to edit Brand Profile
+
+### Boss
+
+1. As a boss I would like to have all of manager features
+2. As a boss I would like to be able to managing my brand employees (Managers, Owners, Editors)
+3. As a boss I would like to be able to managing all my brand businesses
+
+### Moderator
+
+1. As a moderator I would like to have all of user features
+2. As a moderator I would like to be able to delete inappropriate tickets
+3. As a moderator I would like to be able to review reports and ban users when they violate TOS
+4. As a moderator I would like to be able to see all moderators and administrators of the application
+5. As a moderator I would like to be able to create/verificate/ban brands
+6. As a moderator I would like to be able to ban businesses/events
+7. As a moderator I would like to be able to alert users when they violate TOS
+
+### Admin
+
+1. As a admin I would like to have all of moderator features
+2. As a admin I would like to be able to managing users app role (Moderators)
+
+
+
+
+
