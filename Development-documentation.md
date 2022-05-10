@@ -204,7 +204,11 @@
 1. As a admin I would like to have all of moderator features
 2. As a admin I would like to be able to managing users app role (Moderators)
 
+****
 
+## Graphic Project
+
+[Link do Figmy](https://www.figma.com/file/M6TNSMZrfXtN6JdEioZY7G/Graphic-Design?node-id=0%3A1)
 
 
 
