@@ -3,7 +3,8 @@
 'Authorization' -> Bearer + token
 ## Sign up
 ### Example request
-url: localhost:3000/users
+URL: localhost:3000/users
+Method: POST
 ```json
 {
     "email": "test1@test.pl",
@@ -30,7 +31,8 @@ url: localhost:3000/users
 ```
 ## Sign in
 ### Example request
-url: localhost:3000/auth/login
+URL: ```localhost:3000/auth/login```
+Method: POST
 ```json
 {
     "email": "test1@test.pl",
